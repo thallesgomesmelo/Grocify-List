@@ -1,9 +1,9 @@
 import { FlatList, Text, View } from "react-native";
-import CompletedItems from "@/components/list/CompletedItems";
-import ListHeroCard from "@/components/list/ListHeroCard";
-import PendingItemCard from "@/components/list/PendingItemCard";
-import TabScreenBackground from "@/components/TabScreenBackground";
-import { useGroceryStore } from "@/store/grocery-store";
+import CompletedItems from "../../components/list/CompletedItems";
+import ListHeroCard from "../../components/list/ListHeroCard";
+import PendingItemCard from "../../components/list/PendingItemCard";
+import TabScreenBackground from "../../components/TabScreenBackground";
+import { useGroceryStore } from "../../store/grocery-store";
 
 export default function ListScreen() {
   const { items } = useGroceryStore();

@@ -1,10 +1,10 @@
 import { FontAwesome6 } from "@expo/vector-icons";
 import { Text, View } from "react-native";
 import { KeyboardAwareScrollView } from "react-native-keyboard-controller";
-import PlannerFormCard from "@/components/planner/PlannerFormCard";
-import PlannerHeroImage from "@/components/planner/PlannerHeroImage";
-import TabScreenBackground from "@/components/TabScreenBackground";
-import { useGroceryStore } from "@/store/grocery-store";
+import PlannerFormCard from "../../components/planner/PlannerFormCard";
+import PlannerHeroImage from "../../components/planner/PlannerHeroImage";
+import TabScreenBackground from "../../components/TabScreenBackground";
+import { useGroceryStore } from "../../store/grocery-store";
 
 const PlannerScreen = () => {
   const { items } = useGroceryStore();
